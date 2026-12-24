@@ -40,6 +40,7 @@
 
 ─── JETPACK MAPS ───
 2|deathpack|Electricitee
+1|Fly into the sky|Yoor1kk_ger)
 1|Joyride|Zerodin
 2|Joyride 2|Zerodin
 1|mazepack|Im 'corneum
@@ -51,6 +52,7 @@
 1|TOPOS|Im 'corneum
 
 ─── PUSH HOOK MAPS ───
+1|Anaphore|-=TeK=- pikou & Stridouille
 2|Killstreak 1|Tuna
 3|Killstreak 2|Tuna
 2|Push it|Welf
@@ -94,7 +96,6 @@
 3|Allround2|[A] Awesome
 2|Alpha|Kosho
 2|Amethyst|♂S1mple♂
-1|Anaphore|-=TeK=- pikou & Stridouille
 2|Anima|ReD
 3|Anoteex|Deeper
 3|Antrum|»Rogue.
@@ -179,7 +180,6 @@
 3|Flamara|Evoli & RedFight
 3|FlipLipp10|FlipLipp
 2|Flower|Rw
-1|Fly into the sky|Yoor1kk_ger)
 2|Fly Lessons|Jeet
 5|Fly out of hell|Micro
 5|Fly to the Legends|nealson T'nP

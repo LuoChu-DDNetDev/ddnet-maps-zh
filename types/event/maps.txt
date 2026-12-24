@@ -1,12 +1,12 @@
 
 ─── NEW MAPS ───
+5|Abyssicle|PRO_Gaming1921
 3|Memt0ria|Starkiller
 0|2022|bit
 0|2023|louis, Voxel & Arrow
 0|2024|louis
 0|2025|louis, buicchuba, Souly, Voxel, catseyenebulous, melon & ♂S1mple♂
 3|Back in Festivity|Silex & Pipou
-2|Bouncyhold|Pipou
 
 ─── OTHER MAPS ───
 3|2 Days in the back|Silex & Pipou
@@ -17,6 +17,7 @@
 5|Another Encore|Pipou
 5|Arctic Festivity|louis, Im 'corneum, Silex, Voxel & Pipou
 4|Barely Intermediate|Pipou & Themix
+2|Bouncyhold|Pipou
 3|Exit [Weapons Edition]|fikmesån, imp & Pipou
 1|JustRocket|Delo & Pipou
 3|Memento Vivere|Freezy, Shkyyl & Starkiller
